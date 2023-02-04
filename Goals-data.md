@@ -18,7 +18,7 @@ A user may target more than one goal at any given time. That's represented as an
       "2023-1-9": {
         "targetMetricName": "Total Miles Ran",
         "targetMetrickKey": "distance",
-        "targetMetricNumber: 10,
+        "targetMetricNumber": 10
       },
   }
 ```
