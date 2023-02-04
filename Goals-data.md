@@ -17,9 +17,9 @@ A user may target more than one goal at any given time. That's represented as an
     "targetMetrickKey": "distance",
     "targetMetricNumber": null,
     "goalVariesByWeek": true,
-    "goalsByWeek": {
-      "2023-1-9": 10,
-      "2023-1-16": 14
-    }
+    "goalsByWeek": [
+      {"2023-1-9": 10},
+      {"2023-1-16": 14}
+    ]
   }
 ```
