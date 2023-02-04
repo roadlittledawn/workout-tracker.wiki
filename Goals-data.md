@@ -13,12 +13,13 @@ A user may target more than one goal at any given time. That's represented as an
     "displayName": "Hal Hidgen Half Marathon Training",
     "startDate": "2023-1-9",
     "endDate": "2023-4-16",
+    "targetMetricName": "Total Miles Ran",
+    "targetMetrickKey": "distance",
+    "targetMetricNumber": null,
     "goalVariesByWeek": true,
     "goalsByWeek": {
-      "2023-1-9": {
-        "targetMetricName": "Total Miles Ran",
-        "targetMetrickKey": "distance",
-        "targetMetricNumber": 10
-      },
+      "2023-1-9": 10,
+      "2023-1-16": 14
+    }
   }
 ```
